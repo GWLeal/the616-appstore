@@ -4,14 +4,14 @@
     "services": [
         {
             "name": "front",
-            "image": "tombursch/kitchenowl-web:v0.8.1",
+            "image": "tombursch/kitchenowl-web:v0.9.1",
             "isMain": true,
-            "internalPort": 80,
+            "internalPort": 8080,
             "dependsOn": ["back"]
         },
         {
             "name": "back",
-            "image": "tombursch/kitchenowl-backend:v0.8.1",
+            "image": "tombursch/kitchenowl-backend:v0.9.1",
             "environment": [
                 {
                     "key": "JWT_SECRET_KEY",
